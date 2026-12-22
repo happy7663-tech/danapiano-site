@@ -253,7 +253,7 @@ section { padding-block: 72px; }
 /* 로고 뒤 지역 표시 */
 .logo-name, .logo-area { white-space: nowrap; }
 .logo-area { font-size: .72em; color: var(--lilac); margin-left: 4px; }
-@media (max-width: 480px) {
+@media (max-width: 480px), (min-width: 821px) and (max-width: 1000px) {
   .logo-text { line-height: 1.25; }
   .logo-area { display: block; margin-left: 0; }
 }
